@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VMS - Packing & Unboxing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Company Logo" id="logo" />
+    <h1>VMS - Video Monitoring System</h1>
+  </header>
+
+  <main>
+    <div id="scanner-section">
+      <input type="text" id="orderInput" placeholder="Scan or Enter Order ID" />
+      <select id="typeSelect">
+        <option value="packing">Packing</option>
+        <option value="unboxing">Unboxing</option>
+      </select>
+      <button onclick="startNewRecording()">Scan & Start</button>
+    </div>
+
+    <div id="video-section">
+      <video id="preview" autoplay muted></video>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

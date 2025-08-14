@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: linear-gradient(to right, #007BFF, #87CEEB); /* Blue to sky blue */
+  color: white;
+  text-align: center;
+}
+
+header {
+  padding: 20px;
+  background: rgba(0, 0, 50, 0.3);
+}
+
+#logo {
+  width: 100px;
+  margin-bottom: 10px;
+}
+
+main {
+  padding: 20px;
+}
+
+#scanner-section {
+  margin-bottom: 20px;
+}
+
+#orderInput, #typeSelect {
+  padding: 10px;
+  font-size: 16px;
+  margin: 5px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#video-section video {
+  width: 80%;
+  max-width: 600px;
+  border: 4px solid white;
+  border-radius: 10px;
+}
